@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**kikko005/kikko005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there! 👋 I'm Kikko
 
-Here are some ideas to get you started:
+### 💻 Aspiring Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+- 🌱 Currently learning coding
+- 🎮 Gaming enthusiast
+- 🚀 Exploring new technologies
+- 💡 Building cool projects
+
+---
+
+### ⚡ About Me
+
+I'm Kikko, a beginner developer who loves learning new things and creating projects.
+
+---
+
+**Thanks for visiting my profile! ⭐**
+
+
